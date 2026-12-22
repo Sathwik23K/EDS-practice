@@ -10,6 +10,8 @@
 .cards > ul > li {
   border: 1px solid #dadada;
   background-color: var(--background-color);
+  border-radius: 8px;
+  overflow: hidden;
 }
 
 .cards .cards-card-body {
@@ -24,4 +26,13 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+.cards.compact > ul{
+    gap: 16px;
+}
+
+.cards.compact .card-card-body{
+    margin: 12px;
+    font-size: var(--body-font-size-s);
 }
