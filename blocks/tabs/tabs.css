@@ -1,0 +1,99 @@
+
+/* Main Tabs block */
+.tabs {
+  width: 100%;
+  margin: 32px 0;
+  color: #222;
+}
+
+/* Tab navigation container */
+.tabs [role="tablist"] {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  border-bottom: 1px solid #dedede;
+  overflow-x: auto;
+}
+
+/* Individual tab buttons */
+.tabs [role="tab"] {
+  position: relative;
+  flex-shrink: 0;
+  padding: 14px 4px;
+  border: none;
+  background: transparent;
+  color: #777;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+/* Hover state */
+.tabs [role="tab"]:hover {
+  color: #111;
+}
+
+/* Selected tab */
+.tabs [role="tab"][aria-selected="true"] {
+  color: #111;
+  font-weight: 600;
+}
+
+/* Underline for selected tab */
+.tabs [role="tab"][aria-selected="true"]::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: #111;
+  content: "";
+}
+
+/* Keyboard focus indicator */
+.tabs [role="tab"]:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+/* Content panels container */
+.tabs-panels {
+  padding: 28px 4px;
+}
+
+/* Individual content panel */
+.tabs [role="tabpanel"] {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Remove default top margin from first content element */
+.tabs [role="tabpanel"] > :first-child {
+  margin-top: 0;
+}
+
+/* Responsive layout */
+@media (width <=600px) {
+  .tabs [role="tablist"] {
+    gap: 20px;
+  }
+
+  .tabs [role="tab"] {
+    padding: 12px 2px;
+    font-size: 14px;
+  }
+
+  .tabs-panels {
+    padding: 20px 2px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .tabs [role="tab"] {
+    transition: none;
+  }
+}
