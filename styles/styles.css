@@ -18,6 +18,22 @@
   --text-color: #131313;
   --link-color: #3b63fb;
   --link-hover-color: #1d3ecf;
+  --brand-dark-color: #202b32;
+  --brand-accent-color: #d5b58c;
+  --text-on-dark-color: #fff;
+  --text-on-dark-muted-color: #d8e0e4;
+
+  /* layout */
+  --content-max-width: 1120px;
+
+  /* spacing */
+  --spacing-s: 8px;
+  --spacing-m: 24px;
+  --spacing-l: 40px;
+  --spacing-xl: 80px;
+
+  /* radius */
+  --radius-small: 6px;
 
   /* fonts */
   --body-font-family: roboto, roboto-fallback, sans-serif;

@@ -1,0 +1,12 @@
+.announcement{
+    background-color:crimson ;
+    padding:12px;
+    text-align: left;
+}
+
+.announcement-message{
+    color:cornsilk ;
+    font-size:11px;
+    margin: 1px;
+    font-weight: 300;
+}
